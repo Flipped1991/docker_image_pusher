@@ -166,4 +166,5 @@
 #php:8.5.12-fpm-alpine3.24
 #opendronemap/nodeodm:3.6.2-gpu
 #nousresearch/hermes-agent:v0.22.6
-node:24-slim
+#node:24-slim
+elasticdump/elasticsearch-dump
