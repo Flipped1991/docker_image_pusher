@@ -167,4 +167,8 @@
 #opendronemap/nodeodm:3.6.2-gpu
 #nousresearch/hermes-agent:v0.22.6
 #node:24-slim
-elasticdump/elasticsearch-dump
+#elasticdump/elasticsearch-dump
+python:3.13.16-slim
+python:3.13.16
+python:3.14.8-slim
+python:3.14.8
